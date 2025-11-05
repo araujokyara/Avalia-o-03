@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu Site</title>
+</head>
+<body>
+
+    <header>
+
+        <h1>DESKTOP
+        <p>Soluções em Informática</p>
+        </h1>
+
+    </header>
+
+    <nav>
+
+        <a href="">Inicio</a>
+        <a href="https://www.instagram.com/infor_brito?igsh=MTIzZGh5MXp2YzBjNw==">Instagram</a>        
+        <a href="https://wa.me/message/KYUF554ABJO7G1">Contato</a>        
+        <a href="https://paletadecores.com/">Pagina 4</a>        
+
+    </nav>
+
+    <section id="row">
+
+        <aside>
+
+            <h2>Sobre</h2>
+            <h5></h5>
+            <div class="fakeimage"><img src="https://mundocoop.com.br/wp-content/uploads/2023/01/img-4-1.png" alt="Foto 1" width="200" height="150"></div>
+            </div>
+
+            <h3>Galeria</h3>
+
+            <div class="fakeimage"><img src="https://img.freepik.com/vetores-premium/vector-monitor-pc-mouse-keyboard-vector-design_1228438-573.jpg?semt=ais_hybrid&w=740&q=80" alt="Foto 2" width="200" height="150"></div> 
+                       
+            <div class="fakeimage"><img src="https://www.findup.com.br/wp-content/uploads/2020/11/iStock-625135580.jpg " width="200" height="150"></div>
+
+            <div class="fakeimage"><img src="https://cdn.awsli.com.br/600x1000/2159/2159117/produto/247057535/manute-epbactu9m6.jpg " alt="Foto 4" width="200" height="150"></div>
+
+        </aside>
+
+        <main>
+            <article>
+                <h2>PC Gamer</h2>
+                <h5>Monte seu PC Gamer na IS</h5>
+                <img src="C:\Users\PC\Desktop\Atividade2 HTML\Comp1.jpg" alt="">
+                <p>A melhor ferramenta para montar um PC Gamer do zero e totalmente personalizada do seu jeito com peças e preços incríveis. Vem conferir!</p>
+            </article>
+        </main>
+
+    </section>
+
+    <footer>
+        <p>CopyRight - Todos os Direitos Reservados - 2025 | programe.io</p>
+    </footer>
+
+</body>
+</html>
